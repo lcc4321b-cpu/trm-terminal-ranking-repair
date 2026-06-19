@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# External checkouts and private assets
+third_party/
+.cache/
+checkpoints/
+datasets/
+logs/
+runs/
+tmp/
+scratch/
+
+# Generated experiment outputs
+outputs/
+results/analysis/
+
+# Large data/model artifacts
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.bin
+*.safetensors
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.rar
+
+# Local editor/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If this code helps your research, please cite the associated TRM paper."
+title: "Terminal Ranking Metric Repair for Fixed Latent World-Model Planners"
+authors:
+  - name: "TRM Authors"
+year: 2026
+license: MIT
+repository-code: "https://github.com/lcc4321b-cpu/trm-terminal-ranking-repair"

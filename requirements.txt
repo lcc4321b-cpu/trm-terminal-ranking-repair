@@ -1,0 +1,14 @@
+numpy>=1.24
+torch>=2.1
+matplotlib>=3.7
+pandas>=2.0
+scikit-learn>=1.3
+hydra-core>=1.3
+omegaconf>=2.3
+torchvision>=0.16
+pytest>=8.0
+
+# Paper-scale TwoRoom runs also require external checkouts at:
+# - third_party/stable-worldmodel
+# - third_party/le-wm
+# and the same Stable-WorldModel cache/checkpoints used to build the manifest.
